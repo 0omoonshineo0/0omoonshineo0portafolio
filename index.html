@@ -5,9 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MoonShine · Portafolio</title>
 <link rel="stylesheet" href="https://use.typekit.net/wel6uev.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shrikhand&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+
+<!-- PORTADA -->
+<header id="inicio">
+  <img src="media/mil2.png" alt="Portafolio MoonShine">
+</header>
 
 <nav>
   <a class="logo" href="#inicio">MoonShine</a>
@@ -18,11 +25,6 @@
     <a href="#contacto">Contacto</a>
   </div>
 </nav>
-
-<!-- PORTADA -->
-<header id="inicio">
-  <img src="media/mil2.png" alt="Portafolio MoonShine">
-</header>
 
 <!-- FOTOGRAFÍA: para agregar una foto, copia un bloque <figure> y cambia el archivo y el texto -->
 <section id="fotografia" class="seccion">
@@ -95,7 +97,11 @@
 <footer id="contacto">
   <h2>Contacto</h2>
   <p><a href="mailto:Elizabeth_rudas20222@elpoli.edu.co">Elizabeth_rudas20222@elpoli.edu.co</a></p>
-  <p><a href="https://www.instagram.com/0omoonshineo0/" target="_blank" rel="noopener">Instagram @0omoonshineo0</a></p>
+  <div class="redes">
+    <a href="https://www.instagram.com/0omoonshineo0/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></svg>Instagram</a>
+    <a href="https://www.linkedin.com/in/elizabeth-rudas-30ab82258/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v6M8 7.5v.1M12 17v-6M12 14c0-4 5-4 5 0v3"/></svg>LinkedIn</a>
+    <a href="https://www.behance.net/elizaberudasm" target="_blank" rel="noopener" aria-label="Behance"><svg viewBox="0 0 24 24"><path d="M3 6h5a3 3 0 010 6H3zM3 12h5.500a3 3 0 010 6H3zM14 14h7a3.500 3.500 0 10-1 2.500M15 7h5"/></svg>Behance</a>
+  </div>
   <p>The Endless River</p>
   <audio controls loop id="musica" src="media/The Endless River.mp3"></audio>
 </footer>
