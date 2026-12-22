@@ -115,3 +115,20 @@ nav div a:hover{color:var(--tinta)}
 .redes{display:flex;flex-wrap:wrap;justify-content:center;gap:2rem;margin:1.5rem 0}
 .redes a{display:flex;flex-direction:column;align-items:center;gap:.3rem;text-decoration:none}
 .redes svg{width:42px;height:42px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* ===== FONDO BERENJENA, VIDRIO EMPAÑADO Y LETRA NUEVA ===== */
+:root{--fondo:#1b0a2a;--claro:#fff4f8;--rosa:#ff5cb4;--curva:'Fraunces',serif} /* cambia --fondo para otro color */
+body{color:var(--claro);background:radial-gradient(circle at 8% 15%,rgba(255,0,158,.35),transparent 35%),radial-gradient(circle at 92% 45%,rgba(12,181,223,.3),transparent 38%),radial-gradient(circle at 20% 85%,rgba(249,206,5,.2),transparent 35%),var(--fondo);background-attachment:fixed}
+:focus-visible{outline-color:var(--amarillo)}
+h2,h3,nav div a{font-style:italic;font-weight:600;font-variation-settings:"SOFT" 100}
+h2,a,.tarjetas strong,nav div a{color:var(--rosa)}
+nav div a:hover{color:var(--amarillo)}
+
+header,footer{border:1px solid rgba(255,255,255,.22);border-radius:32px;background:linear-gradient(140deg,rgba(255,255,255,.24),rgba(255,255,255,.07));-webkit-backdrop-filter:blur(24px) saturate(150%);backdrop-filter:blur(24px) saturate(150%);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+header{margin:20px 2.5vw 0;padding:14px}
+header img{border-radius:22px}
+footer{margin:3rem 2.5vw 1.5rem;padding:2.5rem 1rem}
+
+.bloque,.tarjetas div{background:rgba(255,255,255,.11)}
+.tarjetas .amarillo,.tarjetas .cian,.franja,.flecha,#videos .texto{color:var(--tinta)}
+#videos .texto{background:rgba(255,255,255,.75)}
