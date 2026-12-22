@@ -61,3 +61,24 @@ addEventListener('pointermove', e => {
 
 /* MÚSICA: volumen suave */
 $('#musica').volume = 0.08;
+
+/* PIEZAS QUE ENCAJAN (solo en computador) */
+function recortar() {
+  const celular = matchMedia('(max-width: 800px)').matches;
+  document.querySelectorAll('.p-video, .p-fotos, .p-habil').forEach(p => {
+    if (celular) { p.style.clipPath = ''; return; }
+    const W = p.offsetWidth, H = p.offsetHeight, c = W / 2, k = 55, r = 30;
+    let d;
+    if (p.classList.contains('p-fotos')) {
+      const S = 90;
+      d = `M${c+k},0 H${W-r} Q${W},0 ${W},${r} V${H-r} Q${W},${H} ${W-r},${H} H${r} Q0,${H} 0,${H-r} V${S+r} Q0,${S} ${r},${S} H${c-k} C${c},${S} ${c},0 ${c+k},0Z`;
+    } else {
+      const y = p.classList.contains('p-habil') ? 110 : H - 90;
+      d = `M${r},0 H${W-r} Q${W},0 ${W},${r} V${y-r} Q${W},${y} ${W-r},${y} H${c+k} C${c},${y} ${c},${H} ${c-k},${H} H${r} Q0,${H} 0,${H-r} V${r} Q0,0 ${r},0Z`;
+    }
+    p.style.clipPath = `path('${d}')`;
+  });
+}
+const medidor = new ResizeObserver(recortar);
+document.querySelectorAll('.pieza').forEach(p => medidor.observe(p));
+addEventListener('resize', recortar);
