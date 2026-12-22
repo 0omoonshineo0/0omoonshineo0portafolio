@@ -98,3 +98,18 @@ audio{max-width:100%}
   #videos .der{right:28%}
 }
 @media(prefers-reduced-motion:reduce){html,.fila{scroll-behavior:auto}}
+
+/* ===== ANCHO COMPLETO, ICONOS Y MASCOTA ===== */
+.seccion{max-width:none}
+footer.pieza{width:auto;max-width:none;margin:2rem 2.5vw 1.5rem}
+#videos{margin:1.2rem 2.5vw}
+#videos .bloque{border-radius:30px}
+.iconos img{width:52px;height:52px;object-fit:contain}
+.iconos span:has(img){background:none}
+.mascota{justify-self:center;max-height:380px;object-fit:contain}
+@media(min-width:1400px){.fila figure{flex-basis:calc((100% - 28px)/3)}}
+@media(max-width:800px){
+  #videos{margin:10px}
+  footer.pieza{margin:10px}
+  .iconos img{width:46px;height:46px}
+}
