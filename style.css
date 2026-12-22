@@ -98,3 +98,20 @@ nav{background:rgba(255,255,255,.55)}
   #videos .izq{left:30%}
   #videos .der{right:30%}
 }
+
+/* ===== AJUSTES: FONDO, MENÚ, TÍTULOS, VIDEOS Y PIE ===== */
+:root{--portada:#f9ce05;--pastel:#fff3b0;--curva:'Shrikhand',cursive}
+body{background:linear-gradient(180deg,var(--portada) 48vw,var(--pastel) calc(48vw + 1100px)) no-repeat,var(--pastel)}
+header{background:var(--portada)}
+h2,h3{font-family:var(--curva)}
+nav{position:static;flex-direction:column;justify-content:center;padding:1rem 4vw 0;background:transparent;-webkit-backdrop-filter:none;backdrop-filter:none}
+nav div{justify-content:center;gap:.5rem 2.5rem}
+nav div a{font-family:var(--curva);font-size:clamp(1.6rem,4vw,3rem);color:#e6007e}
+nav div a:hover{color:var(--tinta)}
+.logo{font-size:2.4rem}
+#videos .bloque{background:rgba(255,0,158,.65);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%)}
+#videos .flecha{background:none;box-shadow:none;border-radius:0;color:rgba(255,255,255,.75);font-size:4rem}
+#videos .flecha:hover{color:#fff}
+.redes{display:flex;flex-wrap:wrap;justify-content:center;gap:2rem;margin:1.5rem 0}
+.redes a{display:flex;flex-direction:column;align-items:center;gap:.3rem;text-decoration:none}
+.redes svg{width:42px;height:42px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
