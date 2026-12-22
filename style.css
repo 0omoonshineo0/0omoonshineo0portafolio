@@ -136,3 +136,17 @@ footer{margin:3rem 2.5vw 1.5rem;padding:2.5rem 1rem}
 /* ===== PROYECTO DESTACADO ===== */
 .destacado{padding:14px;border-radius:32px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.11);-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);box-shadow:0 0 60px rgba(255,0,158,.3)}
 .destacado iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:22px}
+
+/* ===== DOS COLUMNAS ===== */
+.panel{padding:18px;border-radius:32px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.11);-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);box-shadow:0 0 50px rgba(255,0,158,.22)}
+.dos{display:grid;gap:24px;align-items:center}
+.dos>*{min-width:0}
+.video-texto{grid-template-columns:3fr 2fr}
+.texto-fotos{grid-template-columns:2fr 3fr}
+.video-texto iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:22px}
+.dos>div:not(.carrusel){padding:1rem}
+.texto-fotos .fila figure{flex-basis:calc((100% - 16px)/2)}
+#destacado,#fotografia{padding-top:1.5rem;padding-bottom:1.5rem}
+@media(max-width:800px){.dos{grid-template-columns:1fr}}
+.boton{display:inline-block;padding:.6rem 1.6rem;border-radius:999px;background:var(--amarillo);color:var(--tinta);text-decoration:none;font-weight:600}
+.boton:hover{background:var(--verde)}
