@@ -132,3 +132,7 @@ footer{margin:3rem 2.5vw 1.5rem;padding:2.5rem 1rem}
 .bloque,.tarjetas div{background:rgba(255,255,255,.11)}
 .tarjetas .amarillo,.tarjetas .cian,.franja,.flecha,#videos .texto{color:var(--tinta)}
 #videos .texto{background:rgba(255,255,255,.75)}
+
+/* ===== PROYECTO DESTACADO ===== */
+.destacado{padding:14px;border-radius:32px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.11);-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);box-shadow:0 0 60px rgba(255,0,158,.3)}
+.destacado iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:22px}
