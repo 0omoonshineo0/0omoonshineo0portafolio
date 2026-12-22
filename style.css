@@ -113,3 +113,11 @@ footer.pieza{width:auto;max-width:none;margin:2rem 2.5vw 1.5rem}
   footer.pieza{margin:10px}
   .iconos img{width:46px;height:46px}
 }
+
+/* siete iconos en una fila */
+.iconos{gap:8px;padding:0 16px 0 40px}
+.iconos span,.iconos img{width:clamp(32px,3.2vw,52px);height:clamp(32px,3.2vw,52px)}
+@media(max-width:800px){
+  .iconos{flex-wrap:wrap;padding:0 12px 20px}
+  .iconos span,.iconos img{width:44px;height:44px}
+}
