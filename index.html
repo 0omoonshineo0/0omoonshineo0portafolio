@@ -9,41 +9,18 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<header id="inicio"><img src="media/mil2.png" alt="Portafolio MoonShine"></header>
 
+<nav><a href="#fotografia">Fotografía</a><a href="#videos">Videos</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a></nav>
 
-<!-- PORTADA -->
-<header id="inicio">
-  <img src="media/mil2.png" alt="Portafolio MoonShine">
-</header>
-
-<nav>
-  <div>
-    <a href="#fotografia">Fotografía</a>
-    <a href="#videos">Videos</a>
-    <a href="#sobre-mi">Sobre mí</a>
-    <a href="#contacto">Contacto</a>
-  </div>
-</nav>
-
-<!-- PROYECTO DESTACADO -->
 <section id="destacado" class="seccion">
-  <div class="panel dos video-texto">
-    <iframe src="https://www.youtube-nocookie.com/embed/vI5jiIbKKsM" title="Video destacado" loading="lazy" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe>
-    <div>
-      <h3>Sanguis aeternus</h3>
-      <p>Escribe aquí de qué trata el proyecto y qué hiciste en él.</p>
-    </div>
+  <div class="pieza p-video">
+    <div><iframe src="https://www.youtube-nocookie.com/embed/vI5jiIbKKsM" title="Video destacado" loading="lazy" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>
+    <div class="txt-video"><h3>Sanguis aeternus</h3><p>Escribe aquí de qué trata el proyecto y qué hiciste en él.</p></div>
   </div>
-</section>
-
-<!-- FOTOGRAFÍA: para agregar una foto, copia un bloque <figure> y cambia el archivo y el texto -->
-<section id="fotografia" class="seccion">
-  <div class="panel dos texto-fotos">
+  <div class="pieza p-fotos" id="fotografia">
+    <div class="txt-fotos"><h2>Fotografía</h2><p>Escribe aquí sobre tus fotografías.</p></div>
     <div>
-      <h2>Fotografía</h2>
-      <p>Escribe aquí sobre tus fotografías.</p>
-      <a class="boton" href="https://fotografia-nu-drab.vercel.app" target="_blank" rel="noopener">Ver más fotos</a>
-    </div>
   <div class="carrusel">
     <button class="flecha izq" id="fotoPrev" aria-label="Fotos anteriores">‹</button>
     <div class="fila" id="fila">
@@ -53,6 +30,8 @@
     </div>
     <button class="flecha der" id="fotoNext" aria-label="Fotos siguientes">›</button>
   </div>
+      <p class="centro"><a class="boton" href="https://fotografia-nu-drab.vercel.app" target="_blank" rel="noopener">Ver más</a></p>
+    </div>
   </div>
 </section>
 
@@ -61,10 +40,8 @@
   <figure><img id="grande" src="" alt=""><figcaption id="pie"></figcaption></figure>
 </div>
 
-<!-- VIDEOS: cambia data-titulo y data-info. En data-video va el enlace de inserción -->
 <section id="videos" class="seccion">
-  <h2>Videos</h2>
-  <div class="carrusel">
+    <div class="carrusel">
     <button class="flecha izq" id="videoPrev" aria-label="Video anterior">‹</button>
     <div class="bloque">
       <div class="texto rosa" aria-live="polite">
@@ -84,20 +61,17 @@
   </ul>
 </section>
 
-<!-- SOBRE MÍ -->
 <section id="sobre-mi" class="seccion">
-  <div class="bloque">
-    <div class="texto">
-      <h2>Sobre mí</h2>
+  <div class="pieza dos">
+    <div><h2>Sobre mí</h2>
       <p>Soy estudiante de Comunicación Audiovisual con un perfil creativo multidisciplinario e interés en la exploración de lenguajes visuales y narrativos. Mi trabajo abarca la composición visual, la dirección de arte, la fotografía, la ilustración y la producción audiovisual.</p>
-      <p>Disfruto de las artes plásticas y la pintura, especialmente del arte medieval, el prerrenacimiento, el romanticismo, el barroco, el rococó, el pop art y el expresionismo. También me interesan la fotografía espontánea de naturaleza y viajes, y la música clásica y coral.</p>
-    </div>
-    <div class="medio"><img src="media/LUUZ-1 (1).jpg" alt="Fotografía de MoonShine"></div>
+      <p>Disfruto de las artes plásticas y la pintura, especialmente del arte medieval, el prerrenacimiento, el romanticismo, el barroco, el rococó, el pop art y el expresionismo. También me interesan la fotografía espontánea de naturaleza y viajes, y la música clásica y coral.</p></div>
+    <img class="foto" src="media/LUUZ-1 (1).jpg" alt="Fotografía de MoonShine">
   </div>
 
-  <div class="tarjetas">
-    <div class="amarillo"><h3>Habilidades</h3><p>Composición visual, fotografía, ilustración y diseño, dirección de arte, maquillaje y caracterización FX, edición y producción audiovisual.</p></div>
-    <div class="cian"><h3>Herramientas</h3><p>Adobe Photoshop, Illustrator, Premiere Pro y After Effects.</p></div>
+  <div class="pieza p-habil">
+    <div><h2>Habilidades</h2><ul><li>Composición visual y fotografía</li><li>Ilustración y diseño</li><li>Dirección de arte</li><li>Maquillaje y caracterización FX</li><li>Edición y producción audiovisual</li></ul></div>
+    <div class="iconos"><span title="Photoshop">Ps</span><span title="Illustrator">Ai</span><span title="Premiere Pro">Pr</span><span title="After Effects">Ae</span><span title="Maquillaje FX">FX</span></div>
   </div>
 
   <h2>Proyectos destacados</h2>
@@ -108,18 +82,19 @@
   </div>
 </section>
 
-<div class="franja">Este es mi pequeño universo creativo ✦</div>
-
-<footer id="contacto">
-  <h2>Contacto</h2>
-  <p><a href="mailto:Elizabeth_rudas20222@elpoli.edu.co">Elizabeth_rudas20222@elpoli.edu.co</a></p>
-  <div class="redes">
+<footer id="contacto" class="pieza dos">
+  <div>
+    <h2>Contacto</h2>
+    <p><a href="mailto:Elizabeth_rudas20222@elpoli.edu.co">Elizabeth_rudas20222@elpoli.edu.co</a></p>
+    <div class="redes">
     <a href="https://www.instagram.com/0omoonshineo0/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></svg>Instagram</a>
     <a href="https://www.linkedin.com/in/elizabeth-rudas-30ab82258/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v6M8 7.5v.1M12 17v-6M12 14c0-4 5-4 5 0v3"/></svg>LinkedIn</a>
     <a href="https://www.behance.net/elizaberudasm" target="_blank" rel="noopener" aria-label="Behance"><svg viewBox="0 0 24 24"><path d="M3 6h5a3 3 0 010 6H3zM3 12h5.500a3 3 0 010 6H3zM14 14h7a3.500 3.500 0 10-1 2.500M15 7h5"/></svg>Behance</a>
   </div>
-  <p>The Endless River</p>
-  <audio controls loop id="musica" src="media/The Endless River.mp3"></audio>
+    <p>The Endless River</p>
+    <audio controls loop id="musica" src="media/The Endless River.mp3"></audio>
+  </div>
+  <img class="foto chica" src="media/mil2.png" alt="Ilustración de MoonShine">
 </footer>
 
 <script src="script.js"></script>
